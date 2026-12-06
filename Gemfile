@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '~> 7.0.6'
+gem 'rails', '~> 7.1.6'
 # Use Puma as the app server
 gem 'puma', '~> 6.3'
 # Use sqlite3 as the database for Active Record
@@ -26,6 +26,8 @@ gem 'rails-i18n', '~> 7.0.7'
 gem 'rails-controller-testing'
 
 gem 'webmock', group: :test
+gem 'minitest', '~> 5.27.0', group: :test
+
 
 # Use jquery as the JavaScript library
 gem 'jquery-rails', '~> 4.5.1'

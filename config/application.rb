@@ -9,7 +9,7 @@ Bundler.require(*Rails.groups)
 module Projekteuler
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
-    config.load_defaults 7.0
+    config.load_defaults 7.1
 
     # Configuration for the application, engines, and railties goes here.
     #
@@ -20,7 +20,6 @@ module Projekteuler
         'X-Frame-Options' => 'DENY',
         'X-XSS-Protection' => '1; mode=block',
         'X-Content-Type-Options' => 'nosniff',
-        'X-Download-Options' => 'noopen',
         'X-Permitted-Cross-Domain-Policies' => 'none',
         'Referrer-Policy' => 'strict-origin-when-cross-origin'
     }
@@ -34,5 +33,9 @@ module Projekteuler
     config.i18n.load_path += Dir[Rails.root.join('config', 'locales', '**', '*.{rb,yml}').to_s]
     config.i18n.available_locales = :de
     config.i18n.default_locale = :de
+
+    config.active_record.encryption.hash_digest_class = OpenSSL::Digest::SHA1
+
+    config.active_support.cache_format_version = 7.1
   end
 end

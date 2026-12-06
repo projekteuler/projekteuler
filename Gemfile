@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '~> 7.1.6'
+gem 'rails', '~> 7.2.4'
 # Use Puma as the app server
 gem 'puma', '~> 6.3'
 # Use sqlite3 as the database for Active Record
@@ -52,7 +52,7 @@ gem 'diff-lcs'
 gem 'will_paginate', '~> 3.3.1'
 gem 'will_paginate-bootstrap4', '~> 0.2.2'
 
-gem 'devise', '~> 4.8.0'
+gem 'devise', '~> 4.9.4'
 gem 'omniauth'
 gem 'omniauth-rails_csrf_protection'
 gem 'omniauth-github'

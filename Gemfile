@@ -28,6 +28,7 @@ gem 'rails-controller-testing'
 gem 'webmock', group: :test
 gem 'minitest', '~> 5.27.0', group: :test
 
+gem 'csv'
 
 # Use jquery as the JavaScript library
 gem 'jquery-rails', '~> 4.5.1'

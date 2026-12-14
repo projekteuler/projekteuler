@@ -171,7 +171,9 @@ GEM
     marcel (1.2.1)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
-    minitest (5.27.0)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     msgpack (1.8.7)
     multi_xml (0.9.1)
       bigdecimal (>= 3.1, < 5)
@@ -367,7 +369,7 @@ DEPENDENCIES
   jbuilder (~> 2.15.1)
   jquery-rails (~> 4.5.1)
   listen (~> 3.8.0)
-  minitest (~> 5.27.0)
+  minitest (~> 6.1.0)
   mysql2 (~> 0.5.5)
   omniauth
   omniauth-github

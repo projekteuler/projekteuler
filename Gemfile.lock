@@ -108,7 +108,7 @@ GEM
       bigdecimal
       rexml
     crass (1.0.9)
-    csv (3.3.7)
+    csv (3.4.0)
     date (3.6.0)
     devise (5.0.4)
       bcrypt (~> 3.0)

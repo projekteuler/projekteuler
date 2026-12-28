@@ -26,7 +26,7 @@ gem 'rails-i18n', '~> 8.1.2'
 gem 'rails-controller-testing'
 
 gem 'webmock', group: :test
-gem 'minitest', '~> 5.27.0', group: :test
+gem 'minitest', '~> 6.1.0', group: :test
 
 gem 'csv'
 

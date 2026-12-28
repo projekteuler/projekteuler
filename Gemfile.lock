@@ -190,7 +190,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -224,7 +224,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.3.0)
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -373,7 +373,7 @@ DEPENDENCIES
   omniauth
   omniauth-github
   omniauth-rails_csrf_protection
-  puma (~> 8.1)
+  puma (~> 8.2)
   rails (~> 8.1.4.1)
   rails-controller-testing
   rails-i18n (~> 8.1.2)

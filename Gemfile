@@ -37,7 +37,7 @@ gem 'turbolinks', '~> 5.2.1'
 # Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
 gem 'jbuilder', '~> 2.15.1'
 # bundle exec rake doc:rails generates the API under doc/api.
-gem 'sdoc', '~> 2.6.1',          group: :doc
+gem 'sdoc', '~> 2.6.5',          group: :doc
 
 gem 'web-console', '~> 4.3.0', group: :development
 gem 'listen', '~> 3.8.0', group: :development

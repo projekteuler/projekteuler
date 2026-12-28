@@ -43,7 +43,7 @@ gem 'web-console', '~> 4.3.0', group: :development
 gem 'listen', '~> 3.8.0', group: :development
 
 gem 'bootstrap', '~> 5.2.3'
-gem "bootstrap_form", "~> 5.2"
+gem "bootstrap_form", "~> 5.6"
 gem 'font-awesome-sass', '~> 6.7.2'
 
 # Use Diffy for showing translation diffs

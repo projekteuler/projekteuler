@@ -6,7 +6,7 @@ gem 'rails', '~> 8.1.4.1'
 # Use Puma as the app server
 gem 'puma', '~> 8.1'
 # Use sqlite3 as the database for Active Record
-gem 'sqlite3', '~> 2.10.2'
+gem 'sqlite3', '~> 2.11.0'
 
 gem 'mysql2', '~> 0.5.5', group: :production
 
